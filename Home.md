@@ -2,9 +2,9 @@
 ## Unreal 4.23 - C++
 
 1. Estrutura de diretórios
-> Source.
->  Charecters.
->  GamePlays.
->  Plataforms.
+ Source.
+  Charecters.
+  GamePlays.
+  Plataforms.
 
 
