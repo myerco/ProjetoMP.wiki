@@ -3,5 +3,8 @@
 
 1. Estrutura de diretórios
 > Source
+>  Charecters
+>  GamePlays
+>  Plataforms
 
 
