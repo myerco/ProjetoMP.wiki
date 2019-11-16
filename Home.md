@@ -16,7 +16,7 @@
 **UI/Lobby**  
 **UI/MainMenu**  
 
-    https://docs.unrealengine.com/en-US/Engine/UMG/UserGuide/index.html
-    https://fonts.google.com/
-    http://benhumphreys.ca/unreal/ui-bindwidget/
+    https://docs.unrealengine.com/en-US/Engine/UMG/UserGuide/index.html  
+    https://fonts.google.com/  
+    http://benhumphreys.ca/unreal/ui-bindwidget/  
 
