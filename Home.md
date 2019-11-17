@@ -22,7 +22,7 @@
 **UI/Hud**  
 **UI/Lobby**  
 **UI/MainMenu**  
-## 4. Criando mapas  
+## 4. Criando mapas
 **File->New Level| Default**
      UI/LevelTest  
 **File->New Level| Empty Level**
