@@ -14,7 +14,8 @@
      Plataforms: Classes para o tipo plataforma (Triggers, Objetos e ambiente).  
      UI: Classes para os elementos de interface com usuários.  
 ### Content
-     Assets  
+     Assets
+       images  
      Blueprints  
        Characters  
        Plataforms  
@@ -28,8 +29,31 @@
      UI/LevelTest  
 ### **File->New Level| Empty Level**
      UI/MainMenu  
-     UI/TravelMap  
-## 5. Configurando projeto
+     UI/TravelMap
+## 5. Criando classes
+### File->New C++ Class | Show All Classes
+     Parent Class:GameInstance 
+     Name:MPGameInstance
+     Path:"D:\UnrealProjects\ProjetoMP\Source\ProjetoMP\GamePlays\MPGameInstance.cpp"     
+
+     Parent Class:
+     Name:SMPlataform
+     Path:"D:\UnrealProjects\ProjetoMP\Source\ProjetoMP\Plataforms\SMPlataform.cpp"     
+
+     Parent Class:
+     Name:PlataformTrigger
+     Path:"D:\UnrealProjects\ProjetoMP\Source\ProjetoMP\Plataforms\PlataformTrigger.cpp"     
+
+     Parent Class:
+     Name:MainMenu
+     Path:"D:\UnrealProjects\ProjetoMP\Source\ProjetoMP\UI\MainMenu.cpp"
+
+     Parent Class:
+     Name:MenuInterface
+     Path="D:\UnrealProjects\ProjetoMP\Source\ProjetoMP\UI\MenuInterface.cpp"  
+
+
+## 6. Configurando projeto
 ### **Edit->Project Settings**
      Project Name: Plataforms  
      Editor Startup Map: LevelTest  
