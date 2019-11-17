@@ -4,8 +4,7 @@
 
 1. Criando o projeto
 2. Unreal Project Browser | New Project | C++ | Third Person  
-![Unreal Browser](https://drive.google.com/file/d/1XAUyPTig5c6H1uiaxfklES76NoUCr6Qx/view)  
-![teste](https://drive.google.com/file/d/1XAUyPTig5c6H1uiaxfklES76NoUCr6Qx/view)  
+![Unreal Browser](https://github.com/RWTH-EBC/AixLib/issues/820)  
 1. Estrutura de diretórios C++ Classes.  
 **Source/Charecters** : Arquivos para os personagens (Players ou NPC).      
 **Source/GamePlays**: Arquivos para os controles do jogo (Game Instance, Game Mode e etc).    
