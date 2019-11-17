@@ -5,7 +5,7 @@
 
 1. Criando o projeto
 * Diretório de trabalho :   
-    ``D:\UnrealProjects\
+    ``D:\UnrealProjects\``
 * Unreal Project Browser | New Project | C++ | Third Person  
 ![Criando o projeto](https://user-images.githubusercontent.com/7862070/69011156-eeaa1380-093d-11ea-9aee-f933714e30ac.PNG)
 1. Estrutura de diretórios C++ Classes.  
