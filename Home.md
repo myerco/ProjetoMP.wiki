@@ -27,7 +27,7 @@
 **File->New Level| Empty Level**:UI/MainMenu  
 **File->New Level| Empty Level**:UI/TravelMap  
 ## 5. Configurando projeto
-**Edit->Project Settings**
+### **Edit->Project Settings**
      Project Name: Plataforms  
      Editor Startup Map: LevelTest  
      Game Default Map: LevelTest  
