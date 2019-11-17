@@ -23,9 +23,9 @@
 **UI/Lobby**  
 **UI/MainMenu**  
 ## 4. Criando mapas
-**File->New Level| Default**
+### **File->New Level| Default**
      UI/LevelTest  
-**File->New Level| Empty Level**
+### **File->New Level| Empty Level**
      UI/MainMenu  
      UI/TravelMap  
 ## 5. Configurando projeto
