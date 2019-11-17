@@ -1,6 +1,10 @@
 # Projeto Plataforms 
 ## Unreal 4.23 - C++
+## Visual Studio 2019
 
+1. Criando o projeto
+2. Unreal Project Browser | New Project | C++ | Third Person
+![Unreal browser](https://drive.google.com/file/d/1XAUyPTig5c6H1uiaxfklES76NoUCr6Qx/view?usp=sharing)
 1. Estrutura de diretórios C++ Classes.  
 **Source/Charecters** : Arquivos para os personagens (Players ou NPC).      
 **Source/GamePlays**: Arquivos para os controles do jogo (Game Instance, Game Mode e etc).    
