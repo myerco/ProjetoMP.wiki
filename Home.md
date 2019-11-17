@@ -36,22 +36,22 @@
      Name:MPGameInstance
      Path:"D:\UnrealProjects\ProjetoMP\Source\ProjetoMP\GamePlays\MPGameInstance.cpp"     
 
-     Parent Class:
+     Parent Class:StaticMeshActor
      Name:SMPlataform
      Path:"D:\UnrealProjects\ProjetoMP\Source\ProjetoMP\Plataforms\SMPlataform.cpp"     
 
-     Parent Class:
+     Parent Class:Actor
      Name:PlataformTrigger
      Path:"D:\UnrealProjects\ProjetoMP\Source\ProjetoMP\Plataforms\PlataformTrigger.cpp"     
 
-     Parent Class:
+     Parent Class:UserWidget
      Name:MainMenu
      Path:"D:\UnrealProjects\ProjetoMP\Source\ProjetoMP\UI\MainMenu.cpp"
 
-     Parent Class:
+     Parent Class:Interface
      Name:MenuInterface
      Path="D:\UnrealProjects\ProjetoMP\Source\ProjetoMP\UI\MenuInterface.cpp"  
-
+### Organiza as outras classes nos diretórios corretos.
 
 ## 6. Configurando projeto
 ### **Edit->Project Settings**
