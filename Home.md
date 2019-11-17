@@ -6,12 +6,13 @@
 * Diretório de trabalho :   
     ``D:\UnrealProjects\``
 * Unreal Project Browser | New Project | C++ | Third Person  
-![Criando o projeto](https://user-images.githubusercontent.com/7862070/69011156-eeaa1380-093d-11ea-9aee-f933714e30ac.PNG)
-## 1. Estrutura de diretórios C++ Classes.  
-**Source/Charecters** : Arquivos para os personagens (Players ou NPC).      
-**Source/GamePlays**: Arquivos para os controles do jogo (Game Instance, Game Mode e etc).    
-**Source/Plataforms**: Arquivos dos elementos do tipo plataforma (Triggers, Objetos e ambiente)  
-1. Estrutura de diretórios.  
+![Criando o projeto](https://user-images.githubusercontent.com/7862070/69011156-eeaa1380-093d-11ea-9aee-f933714e30ac.PNG)  
+## 2. Estrutura de diretórios C++ Classes.  
+**Source/Charecters** : Classes para os personagens (Players ou NPC).      
+**Source/GamePlays**: Classes para os controles do jogo (Game Instance, Game Mode e etc).    
+**Source/Plataforms**: Classes para o tipo plataforma (Triggers, Objetos e ambiente).  
+**Source/UI**: Classes para os elementos de interface com usuários.  
+## 3. Estrutura de diretórios.  
 **Assets**  
 **Blueprints**  
 **Blueprints/Characters**  
@@ -21,7 +22,7 @@
 **UI/Hud**  
 **UI/Lobby**  
 **UI/MainMenu**  
-1. Referências  
+## Referências  
     https://docs.unrealengine.com/en-US/Engine/UMG/UserGuide/index.html  
     https://fonts.google.com/  
     http://benhumphreys.ca/unreal/ui-bindwidget/  
