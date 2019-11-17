@@ -23,9 +23,11 @@
 **UI/Lobby**  
 **UI/MainMenu**  
 ## 4. Criando mapas  
-**File->New Level| Default**: UI/LevelTest  
-**File->New Level| Empty Level**:UI/MainMenu  
-**File->New Level| Empty Level**:UI/TravelMap  
+**File->New Level| Default**
+     UI/LevelTest  
+**File->New Level| Empty Level**
+     UI/MainMenu  
+     UI/TravelMap  
 ## 5. Configurando projeto
 ### **Edit->Project Settings**
      Project Name: Plataforms  
