@@ -40,7 +40,13 @@
       PlataformTrigger (Actor) 
     UI
       MainMenu (UserWidget)
+        void SetMenuinterface
+        class UButton* Host
+        class UButton* Join
+        void HostServer()
       MenuInterface (Interface)
+        virtual void Host()=0
+
 1. [GameModeBase](https://docs.unrealengine.com/en-US/API/Runtime/Engine/GameFramework/AGameModeBase/index.html)
 1. [GameInstance](https://docs.unrealengine.com/en-US/API/Runtime/Engine/Engine/UGameInstance/index.html)
 1. [Character](https://docs.unrealengine.com/en-US/API/Runtime/Engine/GameFramework/ACharacter/index.html)
