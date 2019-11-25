@@ -36,14 +36,18 @@
     Characters
       PlataformsPlayerCharacter (Character) 
     Plataforms 
-      PlataformsObject (StaticMeshActor)
+      PlataformObject (StaticMeshActor)
       PlataformTrigger (Actor) 
-
+    UI
+      MainMenu (UserWidget)
+      MenuInterface (Interface)
 1. [GameModeBase](https://docs.unrealengine.com/en-US/API/Runtime/Engine/GameFramework/AGameModeBase/index.html)
 1. [GameInstance](https://docs.unrealengine.com/en-US/API/Runtime/Engine/Engine/UGameInstance/index.html)
 1. [Character](https://docs.unrealengine.com/en-US/API/Runtime/Engine/GameFramework/ACharacter/index.html)
 1. [StaticMeshActor](https://docs.unrealengine.com/en-US/API/Runtime/Engine/Engine/AStaticMeshActor/index.html)
 1. [Actor](https://docs.unrealengine.com/en-US/API/Runtime/Engine/GameFramework/AActor/index.html)
+1. [UserWidget](https://docs.unrealengine.com/en-US/API/Runtime/UMG/Blueprint/UUserWidget/index.html)
+1. [Interface](https://docs.unrealengine.com/en-US/API/Runtime/CoreUObject/UObject/UInterface/index.html)
     
 ## Criando mapas
 ### **File->New Level| Default**
